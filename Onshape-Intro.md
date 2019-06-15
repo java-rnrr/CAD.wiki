@@ -1,6 +1,14 @@
 # Onshape Intro
 * When you first log in, you are on the **Documents Page**, where you manage all your documents.
   * To open a document, left click on the document name or double-click anywhere in the highlighted area
+    * To return to the document page, click on the "Onshape" logo in the upper left hand corner
+  * What is a document?
     * A document is NOT a CAD file
-    * A document can contain anything related to one or more projects, such as assemblies, sub-assemblies, parts, drawings, imported parts, or any other project-related data.
+    * A document can contain anything related to one or more projects, such as assemblies, sub-assemblies, parts, drawings, imported parts, or any other project-related data, such as PDF's, images, and videos
+    * Documents keep all your data together in one place in order to make your project easier to manage
+  * On the left hand side of the Document page is the Documents filter 
+    * When the **"My Onshape"** filter is active, every document that you have access to is listed and divided into three sections.
+      * Documents "Last opened by me", makes it easy to find and open documents so you can continue your work.
+        * To open a document, just left-click on the name or double-click the thumbnail image
+   
   * To create a new document, click on the **Create** pull-down menu and select **Document**
