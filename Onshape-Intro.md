@@ -12,6 +12,13 @@
         * To open a document, just left-click on the name or double-click the thumbnail image
       * **Folders** is a method that can be used to manage documents
       * All other documents, not in a Folder, will be in the **Documents** section with the most-recently-modified document at the top.  This lists all the documents that you have access to.  
-    * If you want to filter just those that you created, then you can filter using the **Created by me** filter.
-    * If you want to filter documents that are **Shared with me**, then click on that filter in the left panel
+    * FILTERS
+      * If you want to filter just those that you created, then you can filter using the **Created by me** filter.
+      * If you want to filter documents that are **Shared with me**, then click on that filter in the left panel
+      * If you want to filter on recently opened documents, click on that filter in the left panel
+    * The columns of the documents include the following:
+      * thumbnail image
+      * name of the document (with an optional label underneath) and last opened workspace
+      * etc.
+    * Clicking on the document, opens up a **Details** panel on the right.
   * To create a new document, click on the **Create** pull-down menu and select **Document**
