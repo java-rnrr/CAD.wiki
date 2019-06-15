@@ -8,9 +8,10 @@
     * Documents keep all your data together in one place in order to make your project easier to manage
   * On the left hand side of the Document page is the Documents filter 
     * When the **"My Onshape"** filter is active, every document that you have access to is listed and divided into three sections.
-      * Documents "Last opened by me", makes it easy to find and open documents so you can continue your work.
+      * Documents **"Last opened by me"**, makes it easy to find and open documents so you can continue your work.
         * To open a document, just left-click on the name or double-click the thumbnail image
-      * Folders is a method that can be used to manage documents
+      * **Folders** is a method that can be used to manage documents
       * All other documents, not in a Folder, will be in the **Documents** section with the most-recently-modified document at the top.  This lists all the documents that you have access to.  
-* If you want to filter just those that you created, then you can filter using the 
+    * If you want to filter just those that you created, then you can filter using the **Created by me** filter.
+    * If you want to filter documents that are **Shared with me**, then click on that filter in the left panel
   * To create a new document, click on the **Create** pull-down menu and select **Document**
