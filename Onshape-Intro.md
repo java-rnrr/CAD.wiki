@@ -1,5 +1,6 @@
 # Onshape Intro
 * When you first log in, you are on the **Documents Page**, where you manage all your documents.
+  ![](https://github.com/java-rnrr/CAD/blob/master/Screen%20Shot%202019-09-02%20at%2012.43.12%20AM.png)
   * To open a document, left click on the document name or double-click anywhere in the highlighted area
     * To return to the document page, click on the "Onshape" logo in the upper left hand corner
   * What is a document?
